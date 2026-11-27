@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE carta SYSTEM "exemple1.1.dtd">
+
+<carta>
+	<plat id_plat="P01" categoria="primer">
+		<nom>Esqueixada de bacallà</nom>
+		<preu moneda="EUR">11.50</preu>
+		<alergens>peix</alergens>
+		<disponible estat="si"/>
+	</plat>
+	<plat id_plat="P02" categoria="segon">
+		<nom>Fricandó amb bolets</nom>
+		<preu>15.00</preu>
+		<disponible estat="si"/>
+	</plat>
+	<plat categoria="postre">
+		<nom>Crema catalana</nom>
+		<preu moneda="EUR">5.50</preu>
+		<alergens>ous, lactis</alergens>
+		<disponible estat="no"/>
+	</plat>
+</carta>
