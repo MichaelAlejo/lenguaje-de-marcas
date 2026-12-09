@@ -1,0 +1,11 @@
+<!ELEMENT carta (plat+)>
+<!ELEMENT plat (nom, preu, alergens?, disponible)>
+<!ATTLIST plat id_plat ID #IMPLIED>
+<!ATTLIST plat categoria CDATA #REQUIRED>
+
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT preu (#PCDATA)>
+<!ATTLIST preu moneda CDATA #IMPLIED>
+<!ELEMENT alergens (#PCDATA)>
+<!ELEMENT disponible (#PCDATA)>
+<!ATTLIST disponible estat CDATA #REQUIRED>
