@@ -1,0 +1,18 @@
+<!ELEMENT taller (cotxes, reparacions)>
+
+<!ELEMENT cotxes (cotxe+)>
+<!ELEMENT cotxe (marca, model, electric?)>
+<!ATTLIST cotxe
+    matricula ID #REQUIRED
+    tipus (turisme | furgoneta) "turisme">
+<!ELEMENT marca (#PCDATA)>
+<!ELEMENT model (#PCDATA)>
+<!ELEMENT electric EMPTY>
+
+<!ELEMENT reparacions (reparacio*)>
+<!ELEMENT reparacio (descripcio, preu?)>
+<!ATTLIST reparacio
+    cotxes_ref IDREFS #REQUIRED
+    estat (pendent | llest) "pendent">
+<!ELEMENT descripcio (#PCDATA)>
+<!ELEMENT preu (#PCDATA)>
