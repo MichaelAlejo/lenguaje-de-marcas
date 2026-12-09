@@ -1,0 +1,24 @@
+<!ELEMENT torneig (equips, jugadors, partits)>
+
+<!ELEMENT equips (equip+)>
+<!ELEMENT equip (nom, ciutat)>
+<!ATTLIST equip 
+    id_equip ID #REQUIRED>
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT ciutat (#PCDATA)>
+
+<!ELEMENT jugadors (jugador+)>
+<!ELEMENT jugador (nom_jugador, dorsal, capita?)>
+<!ATTLIST jugador 
+    equip_id IDREF #REQUIRED
+    posicio (porter | defensa | mig | davanter) #IMPLIED>
+<!ELEMENT nom_jugador (#PCDATA)>
+<!ELEMENT dorsal (#PCDATA)>
+<!ELEMENT capita EMPTY>
+
+<!ELEMENT partits (partit*)>
+<!ELEMENT partit (data, resultat?)>
+<!ATTLIST partit 
+    enfrontament IDREFS #REQUIRED>
+<!ELEMENT data (#PCDATA)>
+<!ELEMENT resultat (#PCDATA)>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE aeroport SYSTEM "exemple_dtd_5.dtd">
+
+<aeroport>
+    <vol codi="" tipus="internacional">
+        <origen></origen>
+        <desti></desti>
+        <sortida></sortida>
+        <estat en_hora="si"></estat>
+    </vol>
+
+    <vol codi="" tipus="nacional">
+        <origen></origen>
+        <desti></desti>
+        <sortida></sortida>
+        <estat en_hora="no" porta=""></estat>
+        <observacions></observacions>
+    </vol>
+
+</aeroport>

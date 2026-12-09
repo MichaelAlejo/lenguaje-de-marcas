@@ -1,0 +1,15 @@
+<!ELEMENT aeroport (vol+)>
+<!ELEMENT vol (origen, desti, sortida, estat, observacions?)>
+<!ATTLIST vol 
+    codi CDATA #REQUIRED
+    tipus (nacional | internacional) "nacional">
+
+<!ELEMENT origen (#PCDATA)>
+<!ELEMENT desti (#PCDATA)>
+<!ELEMENT sortida (#PCDATA)>
+<!ELEMENT estat EMPTY>
+<!ATTLIST estat 
+    en_hora (si | no) #REQUIRED
+    porta CDATA #IMPLIED>
+
+<!ELEMENT observacions (#PCDATA)>

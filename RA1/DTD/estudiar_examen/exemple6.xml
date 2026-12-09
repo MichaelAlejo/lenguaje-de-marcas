@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE torneig SYSTEM "exemple_dtd_6.dtd">
+
+<torneig>
+    <equips>
+        <equip id_equip="A1">
+            <nom></nom>
+            <ciutat></ciutat>
+        </equip>
+        <equip id_equip="A2">
+            <nom></nom>
+            <ciutat></ciutat>
+        </equip>
+    </equips>
+
+    <jugadors>
+        <jugador equip_id="A1" posicio="porter">
+            <nom_jugador></nom_jugador>
+            <dorsal></dorsal>
+            <capita></capita>
+        </jugador>
+        <jugador equip_id="A2">
+            <nom_jugador></nom_jugador>
+            <dorsal></dorsal>
+        </jugador>
+    </jugadors>
+
+    <partits>
+        <partit enfrontament="A2 A1">
+            <data></data>
+            <resultat></resultat>
+        </partit>
+    </partits>
+
+
+</torneig>
