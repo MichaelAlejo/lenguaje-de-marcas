@@ -1,11 +1,15 @@
-<!ELEMENT carta (plat+)>
-<!ELEMENT plat (nom, preu, alergens?, disponible)>
-<!ATTLIST plat id_plat ID #IMPLIED>
-<!ATTLIST plat categoria CDATA #REQUIRED>
-
+<!ELEMENT biblioteca (autors, llibres)>
+<!ELEMENT autors (autor+)>
+<!ELEMENT autor (nom, naixement)>
+<!ATTLIST autor codi ID #REQUIRED>
 <!ELEMENT nom (#PCDATA)>
-<!ELEMENT preu (#PCDATA)>
-<!ATTLIST preu moneda CDATA #IMPLIED>
-<!ELEMENT alergens (#PCDATA)>
+<!ELEMENT naixement (#PCDATA)>
+
+<!ELEMENT llibres (llibre+)>
+<!ELEMENT llibre (titol, any, disponible?, resum?)>
+<!ATTLIST llibre isbn CDATA #REQUIRED>
+<!ATTLIST llibre autor_ref IDREF #REQUIRED>
+<!ELEMENT titol (#PCDATA)>
+<!ELEMENT any (#PCDATA)>
 <!ELEMENT disponible (#PCDATA)>
-<!ATTLIST disponible estat CDATA #REQUIRED>
+<!ELEMENT resum (#PCDATA)>

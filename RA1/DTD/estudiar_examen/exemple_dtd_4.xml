@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE biblioteca SYSTEM "exemple4.dtd">
+
+<biblioteca>
+	<autors>
+		<autor codi="A1">
+			<nom>Mercè Rodoreda</nom>
+			<naixement>1908</naixement>
+		</autor>
+		<autor codi="A2">
+			<nom>Jaume Cabré</nom>
+			<naixement>1947</naixement>
+		</autor>
+	</autors>
+	<llibres>
+		<llibre isbn="978-84-297-6765-0" autor_ref="A1">
+			<titol>La plaça del Diamant</titol>
+			<any>1962</any>
+			<disponible/>
+		</llibre>
+		<llibre isbn="978-84-8256-966-6" autor_ref="A2">
+			<titol>Jo confesso</titol>
+			<any>2011</any>
+			<resum>Novel·la sobre la culpa i la història europea.</resum>
+		</llibre>
+		<llibre isbn="978-84-297-7356-9" autor_ref="A1">
+			<titol>Mirall trencat</titol>
+			<any>1974</any>
+			<disponible/>
+		</llibre>
+	</llibres>
+</biblioteca>

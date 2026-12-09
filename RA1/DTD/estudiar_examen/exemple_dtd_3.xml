@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE carta SYSTEM "exemple4.dtd">
+<!DOCTYPE carta SYSTEM "exemple3.dtd">
 
 <carta>
 	<plat id_plat="P01" categoria="primer">
