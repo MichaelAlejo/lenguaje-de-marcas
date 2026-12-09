@@ -1,0 +1,18 @@
+<!ELEMENT biblioteca (autors, llibres)>
+<!ELEMENT autors (autor+)>
+<!ELEMENT autor (nom, pais?)>
+<!ATTLIST autor id_autor ID #REQUIRED>
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT pais (#PCDATA)>
+
+<!ELEMENT llibres (llibre+)>
+<!ELEMENT llibre (titol, any, disponible?, etiquetes?)>
+<!ATTLIST llibre isbn CDATA #REQUIRED 
+autor_ref IDREF #REQUIRED
+idioma CDATA #IMPLIED>
+
+<!ELEMENT titol (#PCDATA)>
+<!ELEMENT any (#PCDATA)>
+<!ELEMENT disponible EMPTY>
+<!ELEMENT etiquetes (etiqueta+)>
+<!ELEMENT etiqueta (#PCDATA)>
