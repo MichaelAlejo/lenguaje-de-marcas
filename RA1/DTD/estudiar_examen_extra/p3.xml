@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE festival SYSTEM "festival.dtd">
+
+<festival>
+    <escenaris>
+        <escenari id_escenari="E1">
+            <nom>Escenari Principal</nom>
+            <aforament>15000</aforament>
+        </escenari>
+        <escenari id_escenari="E2">
+            <nom>Carpa Electrònica</nom>
+            <aforament>4000</aforament>
+        </escenari>
+    </escenaris>
+
+    <artistes>
+        <artista escenari_id="E1" estil="rock">
+            <nom_artista>The Strokes</nom_artista>
+            <pais>EUA</pais>
+            <cap_cartell/>
+        </artista>
+        <artista escenari_id="E2">
+            <nom_artista>Bicep</nom_artista>
+            <pais>Regne Unit</pais>
+        </artista>
+    </artistes>
+
+    <actuacions>
+        <actuacio participants="E1 E2">
+            <dia>Divendres</dia>
+            <hora_inici>22:00</hora_inici>
+        </actuacio>
+    </actuacions>
+</festival>
