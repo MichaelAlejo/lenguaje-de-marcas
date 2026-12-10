@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE taller SYSTEM "p2.dtd">
+
+<taller>
+    <cotxes>
+        <cotxe matricula="A111" tipus="furgoneta">
+            <marca></marca>
+            <model></model>
+        </cotxe>
+        <cotxe matricula="A222" tipus="turisme">
+            <marca></marca>
+            <model></model>
+            <electric />
+        </cotxe>
+    </cotxes>
+
+    <reparacions>
+        <reparacio cotxes_ref="A111" estat="llest">
+            <descripcio></descripcio>
+            <preu></preu>
+        </reparacio>
+        <reparacio cotxes_ref="A222" estat="pendent">
+            <descripcio></descripcio>
+            <preu></preu>
+        </reparacio>
+    </reparacions>
+</taller>
