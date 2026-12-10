@@ -1,0 +1,28 @@
+<!ELEMENT hospital (departaments, metges, ingressos)>
+
+<!ELEMENT departaments (departament+)>
+<!ELEMENT departament (nom_dep, planta)>
+<!ATTLIST departament
+    codi_dep ID #REQUIRED
+    urgencies (si | no) "no">
+<!ELEMENT nom_dep (#PCDATA)>
+<!ELEMENT planta (#PCDATA)>
+
+<!ELEMENT metges (metge+)>
+<!ELEMENT metge (nom, especialitat, cap_servei?)>
+<!ATTLIST metge
+    num_colegiat ID #REQUIRED
+    dep_id IDREF #REQUIRED
+    torn (mati | tarda | nit) #IMPLIED>
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT especialitat (#PCDATA)>
+<!ELEMENT cap_servei EMPTY>
+
+<!ELEMENT ingressos (ingres*)>
+<!ELEMENT ingres (pacient, data_ingres, observacions?)>
+<!ATTLIST ingres
+    equip_medic IDREFS #REQUIRED
+    estat (actiu | alta) "actiu">
+<!ELEMENT pacient (#PCDATA)>
+<!ELEMENT data_ingres (#PCDATA)>
+<!ELEMENT observacions (#PCDATA)>
