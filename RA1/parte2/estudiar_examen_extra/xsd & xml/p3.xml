@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plataforma xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  
+    <curs id_curs="C-101" modalitat="presencial">
+        <titol>Bases de Dades SQL</titol>
+        <hores>40</hores>
+        <aula>Aula 204</aula>
+        <certificat />
+    </curs>
+    <curs id_curs="C-102">
+        <titol>Introducció a XML i XSD</titol>
+        <hores>25</hores>
+        <enllac_streaming>https://classe.exemple.cat/xml</enllac_streaming>
+    </curs>
+</plataforma>
