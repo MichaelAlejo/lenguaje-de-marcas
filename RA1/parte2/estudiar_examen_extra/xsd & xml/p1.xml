@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gimnas xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  
+  <entrenadors>
+        <entrenador codi="E01">
+            <nom>Marc</nom>
+            <especialitat>Crossfit</especialitat>
+        </entrenador>
+        <entrenador codi="E02">
+            <nom>Laura</nom>
+        </entrenador>
+    </entrenadors>
+    <classes>
+        <classe entrenador_ref="E01" nivell="avançat">
+            <nom_classe>HIIT Intensiu</nom_classe>
+            <places>15</places>
+            <activa>true</activa>
+        </classe>
+        <classe entrenador_ref="E02">
+            <nom_classe>Ioga</nom_classe>
+            <places>20</places>
+            <activa>false</activa>
+        </classe>
+    </classes>
+</gimnas>
