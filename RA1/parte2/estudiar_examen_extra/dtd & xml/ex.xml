@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<llibreria>
+    <editorials>
+        <edtorial id_ed="A1" pais="Catalunya">
+            <nom_ed></nom_ed>
+        </edtorial>
+        <edtorial id_ed="A2" pais="Altres">
+            <nom_ed></nom_ed>
+        </edtorial>
+    </editorials>
+    <llibres>
+        <llibre codi_llibre="" editorial_ref="A1">
+            <titol></titol>
+            <isbn></isbn>
+            <novetat />
+        </llibre>
+        <llibre codi_llibre="" editorial_ref="A2">
+            <titol></titol>
+            <deposit_legal></deposit_legal>
+        </llibre>
+    </llibres>
+</llibreria>
