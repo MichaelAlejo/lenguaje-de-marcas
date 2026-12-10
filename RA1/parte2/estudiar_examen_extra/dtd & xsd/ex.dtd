@@ -1,0 +1,12 @@
+<!ELEMENT clinica (veterinaris, mascotes)>
+<!ELEMENT veterinaris (veterinari+)>
+<!ELEMENT veterinari (nom, torn?)>
+<!ATTLIST veterinari id_vet ID #REQUIRED>
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT torn (#PCDATA)>
+
+<!ELEMENT masoctes (mascota+)>
+<!ELEMENT mascota (nom_mascota, edat)>
+<!ATTLIST masctoa metge IDREF #REQUIRED especie CDATA #REQUIRED>
+<!ELEMENT nom_mascota (#PCDATA)>
+<!ELEMENT edat (#PCDATA)>
