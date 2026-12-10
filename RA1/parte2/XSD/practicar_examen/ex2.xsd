@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="empresa">
+
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="empleats">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="empleat" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="nom" type="xs:string"></xs:element>
+                                        <xs:element name="cognoms" type="xs:string"></xs:element>
+                                        <xs:element name="edat" type="xs:positiveInteger"></xs:element>
+                                        <xs:element name="departament" type="xs:string"></xs:element>
+                                        <xs:element name="salari" type="xs:double"></xs:element>
+                                        <xs:element name="correu" type="xs:string"></xs:element>
+                                        <xs:element name="actiu" type="xs:boolean"></xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="id" type="xs:positiveInteger"></xs:attribute>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                <xs:element name="departaments">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="departament" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="nom" type="xs:string"></xs:element>
+                                        <xs:element name="ubicacio" type="xs:string"></xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="codi" type="xs:ID"></xs:attribute>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+
+    </xs:element>
+</xs:schema>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<botiga xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="ex3.xsd">
+    <informacio>
+        <nom>TechStore</nom>
+        <adreca>Rambla Catalunya 25</adreca>
+        <telefon>934567890</telefon>
+    </informacio>
+
+    <clients>
+        <client id="C001" tipus="particular">
+            <nom>Marc</nom>
+            <cognoms>Puig Ferrer</cognoms>
+            <email>marc@gmail.com</email>
+            <edat>25</edat>
+            <adreca>
+                <carrer>Carrer Major 10</carrer>
+                <ciutat>Barcelona</ciutat>
+                <codi_postal>08001</codi_postal>
+            </adreca>
+        </client>
+
+        <client id="C002" tipus="empresa">
+            <nom>Laura</nom>
+            <cognoms>Martínez Soler</cognoms>
+            <email>laura@empresa.com</email>
+            <edat>35</edat>
+            <adreca>
+                <carrer>Avinguda Diagonal 50</carrer>
+                <ciutat>Girona</ciutat>
+                <codi_postal>17001</codi_postal>
+            </adreca>
+        </client>
+    </clients>
+
+    <productes>
+        <producte id="P001" categoria="informatica">
+            <nom>Portàtil</nom>
+            <descripcio>Ordinador portàtil de 15 polzades</descripcio>
+            <preu moneda="EUR">899.99</preu>
+            <estoc>12</estoc>
+            <disponible>true</disponible>
+        </producte>
+
+        <producte id="P002" categoria="accessoris">
+            <nom>Ratolí sense fils</nom>
+            <descripcio>Ratolí òptic Bluetooth</descripcio>
+            <preu moneda="EUR">25.50</preu>
+            <estoc>50</estoc>
+            <disponible>true</disponible>
+        </producte>
+
+        <producte id="P003" categoria="informatica">
+            <nom>Monitor</nom>
+            <descripcio>Monitor LED de 27 polzades</descripcio>
+            <preu moneda="EUR">199.99</preu>
+            <estoc>0</estoc>
+            <disponible>false</disponible>
+        </producte>
+    </productes>
+
+    <comandes>
+        <comanda numero="1001" estat="enviada">
+            <data>2026-10-15</data>
+            <client>C001</client>
+
+            <linies>
+                <linia>
+                    <producte>P001</producte>
+                    <quantitat>1</quantitat>
+                    <preu_unitari>899.99</preu_unitari>
+                </linia>
+
+                <linia>
+                    <producte>P002</producte>
+                    <quantitat>2</quantitat>
+                    <preu_unitari>25.50</preu_unitari>
+                </linia>
+            </linies>
+
+            <total>950.99</total>
+            <metode_pagament>targeta</metode_pagament>
+        </comanda>
+
+        <comanda numero="1002" estat="pendent">
+            <data>2026-10-20</data>
+            <client>C002</client>
+
+            <linies>
+                <linia>
+                    <producte>P002</producte>
+                    <quantitat>3</quantitat>
+                    <preu_unitari>25.50</preu_unitari>
+                </linia>
+            </linies>
+
+            <total>76.50</total>
+            <metode_pagament>transferencia</metode_pagament>
+        </comanda>
+    </comandes>
+</botiga>

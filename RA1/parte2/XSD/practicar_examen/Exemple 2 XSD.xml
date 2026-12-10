@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<empresa xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="ex2.xsd">
+    <empleats>
+        <empleat id="1">
+            <nom>Joan</nom>
+            <cognoms>Garcia López</cognoms>
+            <edat>28</edat>
+            <departament>Informàtica</departament>
+            <salari>2500.50</salari>
+            <correu>joan@gmail.com</correu>
+            <actiu>true</actiu>
+        </empleat>
+
+        <empleat id="2">
+            <nom>Maria</nom>
+            <cognoms>Martínez Pérez</cognoms>
+            <edat>32</edat>
+            <departament>Recursos Humans</departament>
+            <salari>2800.00</salari>
+            <correu>maria@gmail.com</correu>
+            <actiu>false</actiu>
+        </empleat>
+    </empleats>
+
+    <departaments>
+        <departament codi="D01">
+            <nom>Informàtica</nom>
+            <ubicacio>Planta 2</ubicacio>
+        </departament>
+
+        <departament codi="D02">
+            <nom>Recursos Humans</nom>
+            <ubicacio>Planta 1</ubicacio>
+        </departament>
+    </departaments>
+</empresa>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:element name="biblioteca">
+        <xs:complexType>
+            <xs:sequence>
+
+                <xs:element name="nom" type="xs:string"/>
+
+                <xs:element name="adreca">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="carrer" type="xs:string"/>
+                            <xs:element name="ciutat" type="xs:string"/>
+                            <xs:element name="codi_postal">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:pattern value="[0-9]{5}"/>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <xs:element name="llibres">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="llibre" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="titol" type="xs:string"/>
+                                        <xs:element name="autor" type="xs:string"/>
+                                        <xs:element name="any_publicacio">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:integer">
+                                                    <xs:minInclusive value="1900"/>
+                                                    <xs:maxInclusive value="2026"/>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <xs:element name="preu">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:decimal">
+                                                    <xs:minExclusive value="0"/>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <xs:element name="disponible" type="xs:boolean"/>
+                                    </xs:sequence>
+
+                                    <xs:attribute name="isbn" type="xs:string" use="required"/>
+
+                                    <xs:attribute name="categoria" use="required">
+                                        <xs:simpleType>
+                                            <xs:restriction base="xs:string">
+                                                <xs:enumeration value="novel·la"/>
+                                                <xs:enumeration value="ciencia"/>
+                                                <xs:enumeration value="historia"/>
+                                                <xs:enumeration value="fantasia"/>
+                                            </xs:restriction>
+                                        </xs:simpleType>
+                                    </xs:attribute>
+
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <xs:element name="socis">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="soci" minOccurs="1" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="nom" type="xs:string"/>
+                                        <xs:element name="cognoms" type="xs:string"/>
+                                        <xs:element name="edat">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:integer">
+                                                    <xs:minInclusive value="16"/>
+                                                    <xs:maxInclusive value="100"/>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <xs:element name="email" type="xs:string"/>
+                                    </xs:sequence>
+
+                                    <xs:attribute name="id" type="xs:integer" use="required"/>
+
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>
+
