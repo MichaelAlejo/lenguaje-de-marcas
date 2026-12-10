@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flota xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  
+    <vehicle matricula="4582KLP" combustible="hibrid">
+        <model>Toyota Corolla</model>
+        <any>2023</any>
+        <quilometres>18500</quilometres>
+        <preu_dia moneda="EUR">45.50</preu_dia>
+    </vehicle>
+    <vehicle matricula="9012MNR" combustible="electric">
+        <model>Tesla Model 3</model>
+        <any>2026</any>
+        <quilometres>0</quilometres>
+        <preu_dia moneda="EUR">79.99</preu_dia>
+    </vehicle>
+</flota>
