@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hospital SYSTEM "p4.dtd">
+
+<hospital>
+    <departaments>
+        <departament codi_dep="A1" urgencies="no">
+            <nom_dep></nom_dep>
+            <planta></planta>
+        </departament>
+        <departament codi_dep="A3" urgencies="si">
+            <nom_dep></nom_dep>
+            <planta></planta>
+        </departament>
+    </departaments>
+
+    <metges>
+        <metge num_colegiat="A11" dep_id="A3" torn="nit">
+            <nom></nom>
+            <especialitat></especialitat>
+            <cap_servei />
+        </metge>
+        <metge num_colegiat="B11" dep_id="A1">
+            <nom></nom>
+            <especialitat></especialitat>
+        </metge>
+    </metges>
+
+    <ingressos>
+        <ingres equip_medic="A11 B11" estat="actiu">
+            <pacient></pacient>
+            <data_ingres></data_ingres>
+            <observacions></observacions>
+        </ingres>
+        <ingres equip_medic="A11 B11" estat="actiu">
+            <pacient></pacient>
+            <data_ingres></data_ingres>
+            <observacions></observacions>
+        </ingres>
+    </ingressos>
+</hospital>
