@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<biblioteca xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="Exemple%204%20XSD.xsd">
+
+    <nom></nom>
+    <adreca>
+        <carrer></carrer>
+        <ciutat></ciutat>
+        <codi_postal>08921</codi_postal>
+    </adreca>
+
+    <llibres>
+        <llibre isbn="" categoria="ciencia">
+            <titol></titol>
+            <autor></autor>
+            <any_publicacio>2000</any_publicacio>
+            <preu>10</preu>
+            <disponible>true</disponible>
+        </llibre>
+    </llibres>
+
+    <socis>
+        <soci id="10">
+            <nom></nom>
+            <cognoms></cognoms>
+            <edat>17</edat>
+            <email></email>
+        </soci>
+    </socis>
+</biblioteca>
