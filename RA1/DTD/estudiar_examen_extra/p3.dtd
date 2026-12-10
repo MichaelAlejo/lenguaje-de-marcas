@@ -1,0 +1,21 @@
+<!ELEMENT festival (escenaris, artistes, actuacions)>
+<!ELEMENT escenaris (escenari+)>
+<!ELEMENT escenari (nom, aforament)>
+<!ATTLIST escenari id_escenari ID #REQUIRED>
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT aforament (#PCDATA)>
+
+<!ELEMENT artistes (artista+)>
+<!ELEMENT artista (nom_artista, pais, cap_cartell?)>
+<!ATTLIST artista
+    escenari_id IDREF #REQUIRED
+    estil CDATA #IMPLIED>
+<!ELEMENT nom_artista (#PCDATA)>
+<!ELEMENT pais (#PCDATA)>
+<!ELEMENT cap_cartell EMPTY>
+
+<!ELEMENT actuacions (actuacio)>
+<!ELEMENT actuacio (dia, hora_inici)>
+<!ATTLIST actuacio participants IDREFS #REQUIRED>
+<!ELEMENT dia (#PCDATA)>
+<!ELEMENT hora_inici (#PCDATA)>
