@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE biblioteca SYSTEM "biblio_dtd.dtd">
+<biblioteca>
+    <autor codi="A01">J.R.R. Tolkien</autor>
+    <autor codi="A02">Isaac Asimov</autor>
+
+    <llibre isbn="L10" autor="A01" format="tapa_dura">
+        <titol>El Hobbit</titol>
+        <pagines>310</pagines>
+    </llibre>
+    <llibre isbn="L20" autor="A02">
+        <titol>Fundación</titol>
+        <pagines>255</pagines>
+        <digital />
+    </llibre>
+</biblioteca>
