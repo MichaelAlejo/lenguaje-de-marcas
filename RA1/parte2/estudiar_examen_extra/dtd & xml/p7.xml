@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE campus SYSTEM "campus_dtd.dtd">
+<campus>
+    <professor dni="P10">Elena Costa</professor>
+    <curs id="C100" docent="P10" modalitat="online">
+        <nom>Bases de Dades</nom>
+        <aula_virtual>https://campus.test/bd</aula_virtual>
+    </curs>
+    <curs id="C200" docent="P10" modalitat="presencial">
+        <nom>Sistemes Informàtics</nom>
+        <aula_fisica>Aula 204</aula_fisica>
+        <optativa />
+    </curs>
+</campus>
