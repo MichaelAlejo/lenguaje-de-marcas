@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<taller xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="taller.xsd">
+    <mecanic codi="MEC1" especialitat="motor">Jordi Serra</mecanic>
+    <mecanic codi="MEC2">Marta Puig</mecanic>
+
+    <reparacio id="REP10" mecanics="MEC1 MEC2">
+        <matricula>1234BCD</matricula>
+        <cost moneda="EUR">320.50</cost>
+        <garantia />
+    </reparacio>
+    <reparacio id="REP20" mecanics="MEC2">
+        <matricula>5678FGH</matricula>
+        <cost moneda="EUR">85.00</cost>
+    </reparacio>
+</taller>
