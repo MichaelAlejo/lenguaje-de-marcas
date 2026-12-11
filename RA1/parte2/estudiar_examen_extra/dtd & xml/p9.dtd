@@ -1,0 +1,16 @@
+<!ELEMENT empresa (empleat+, projecte+)>
+<!ELEMENT empleat (#PCDATA)>
+<!ATTLIST empleat
+    codi ID #REQUIRED
+    carrec CDATA #IMPLIED
+>
+
+<!ELEMENT projecte (titol, pressupost, descripcio?)>
+<!ATTLIST projecte
+    ref ID #REQUIRED
+    equip IDREFS #REQUIRED
+    estat (actiu | tancat) #REQUIRED
+>
+<!ELEMENT titol (#PCDATA)>
+<!ELEMENT pressupost (#PCDATA)>
+<!ELEMENT descripcio (#PCDATA)>
