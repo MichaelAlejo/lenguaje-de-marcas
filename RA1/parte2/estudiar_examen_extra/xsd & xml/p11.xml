@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<festival xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="festival.xsd">
+    <escenari id="ESC1" capacitat="15000">Main Stage</escenari>
+    <escenari id="ESC2" capacitat="4000">Electronic Tent</escenari>
+
+    <concert codi="C01" escenari="ESC1">
+        <artista>Bad Bunny</artista>
+        <hora>23:00:00</hora>
+        <entrada preu="85.00" vip="true" />
+    </concert>
+    <concert codi="C02" escenari="ESC2" teloners="C01">
+        <artista>Bizarrap</artista>
+        <hora>01:30:00</hora>
+        <entrada preu="60.00" />
+    </concert>
+</festival>
