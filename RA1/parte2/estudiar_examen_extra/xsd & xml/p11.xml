@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <festival xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-          xsi:noNamespaceSchemaLocation="festival.xsd">
+          xsi:noNamespaceSchemaLocation="p11.xsd">
     <escenari id="ESC1" capacitat="15000">Main Stage</escenari>
     <escenari id="ESC2" capacitat="4000">Electronic Tent</escenari>
 

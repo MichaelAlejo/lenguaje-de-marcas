@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <botiga xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xsi:noNamespaceSchemaLocation="botiga.xsd">
+        xsi:noNamespaceSchemaLocation="p9.xsd">
     <categoria id="CAT01">Hardware</categoria>
     <categoria id="CAT02">Perifèrics</categoria>
 

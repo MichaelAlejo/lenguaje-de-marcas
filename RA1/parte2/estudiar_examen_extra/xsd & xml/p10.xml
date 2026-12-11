@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <clinica xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:noNamespaceSchemaLocation="clinica.xsd">
+         xsi:noNamespaceSchemaLocation="p10.xsd">
     <veterinari colegiat="V100">Dr. Jordi Ferrer</veterinari>
     <veterinari colegiat="V200">Dra. Laia Camps</veterinari>
 

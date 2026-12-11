@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="festival">
+
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="escenari" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:simpleContent>
+                            <xs:extension base="xs:string">
+                                <xs:attribute name="id" type="xs:ID"></xs:attribute>
+                                <xs:attribute name="capacitat" type="xs:integer"></xs:attribute>
+                            </xs:extension>
+                        </xs:simpleContent>
+                    </xs:complexType>
+                </xs:element>
+
+                <xs:element name="concert" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="artista" type="xs:string"></xs:element>
+                            <xs:element name="hora" type="xs:time"></xs:element>
+                            <xs:element name="entrada">
+                                <xs:complexType>
+                                    <xs:attribute name="preu" type="xs:double"></xs:attribute>
+                                    <xs:attribute name="vip" type="xs:boolean" use="optional"></xs:attribute>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="codi" type="xs:ID"></xs:attribute>
+                        <xs:attribute name="escenari" type="xs:IDREF"></xs:attribute>
+                        <xs:attribute name="teloners" type="xs:IDREF" use="optional"></xs:attribute>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+        
+    </xs:element>
+</xs:schema>
