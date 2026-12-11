@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<enviaments xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:noNamespaceSchemaLocation="enviaments.xsd">
+    <paquet seguiment="P001" prioritat="urgent">
+        <destinatari>Carla Gómez</destinatari>
+        <pes unitat="kg">2.5</pes>
+        <domicili>Carrer Major 12, Barcelona</domicili>
+    </paquet>
+    <paquet seguiment="P002" prioritat="normal">
+        <destinatari>David Ruiz</destinatari>
+        <pes unitat="g">450</pes>
+        <punt_recollida>Locker Estació Nord</punt_recollida>
+    </paquet>
+</enviaments>
