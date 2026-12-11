@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="gimnas">
+
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="entrenadors">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="entrenador" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="nom" type="xs:string"></xs:element>
+                                        <xs:element name="especialitat" type="xs:string" minOccurs="0"></xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="codi" type="xs:ID"></xs:attribute>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <xs:element name="classes">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="classe" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="nom_classe" type="xs:string"></xs:element>
+                                        <xs:element name="places" type="xs:positiveInteger"></xs:element>
+                                        <xs:element name="activa" type="xs:boolean"></xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="entrenador_ref" type="xs:IDREF"></xs:attribute>
+                                    <xs:attribute name="nivell" type="xs:string" use="optional"></xs:attribute>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+
+    </xs:element>
+</xs:schema>
