@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<botiga xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="botiga.xsd">
+    <categoria id="CAT01">Hardware</categoria>
+    <categoria id="CAT02">Perifèrics</categoria>
+
+    <producte codi="PR01" cat="CAT01">
+        <nom>Targeta Gràfica RTX 5070</nom>
+        <preu moneda="EUR">649.99</preu>
+        <estoc unitats="12" />
+    </producte>
+    <producte codi="PR02" cat="CAT02">
+        <nom>Teclat Mecànic RGB</nom>
+        <preu moneda="USD">119.50</preu>
+        <estoc unitats="0" />
+        <descompte>15</descompte>
+    </producte>
+</botiga>
