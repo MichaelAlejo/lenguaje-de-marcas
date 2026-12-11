@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <taller xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xsi:noNamespaceSchemaLocation="taller.xsd">
+        xsi:noNamespaceSchemaLocation="p12.xsd">
     <mecanic codi="MEC1" especialitat="motor">Jordi Serra</mecanic>
     <mecanic codi="MEC2">Marta Puig</mecanic>
 

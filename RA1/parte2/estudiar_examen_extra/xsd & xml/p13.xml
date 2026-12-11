@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<restaurant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="p13.xsd">
+
+    <comanda ref="CMD-999" metode="efectiu">
+        <plat quantitat="2"></plat>
+        <taula>10</taula>
+        <observacions></observacions>
+    </comanda>
+
+        <comanda ref="CMD-111">
+        <plat quantitat="3"></plat>
+        <adreca></adreca>
+        <pagat></pagat>
+    </comanda>
+</restaurant>

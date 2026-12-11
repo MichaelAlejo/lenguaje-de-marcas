@@ -21,7 +21,7 @@
                                         </xs:extension>
                                     </xs:simpleContent>
                                 </xs:complexType>
-                            </plat>
+                            </xs:element>
                             <xs:choice>
                                 <xs:element name="taula" type="xs:positiveInteger" />
                                 <xs:element name="adreca" type="xs:string" />

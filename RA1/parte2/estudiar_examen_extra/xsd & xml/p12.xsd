@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="taller">
+
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="mecanic" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:simpleContent>
+                            <xs:extension base="xs:string">
+                                <xs:attribute name="codi" type="xs:ID"></xs:attribute>
+                                <xs:attribute name="especialitat" type="xs:string" use="optional"></xs:attribute>
+                            </xs:extension>
+                        </xs:simpleContent>
+                    </xs:complexType>
+                </xs:element>
+
+                <xs:element name="reparacio" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="matricula" type="xs:string"></xs:element>
+                            <xs:element name="cost">
+                                <xs:complexType>
+                                    <xs:simpleContent>
+                                        <xs:extension base="xs:double">
+                                            <xs:attribute name="moneda" type="xs:string"></xs:attribute>
+                                        </xs:extension>
+                                    </xs:simpleContent>
+                                </xs:complexType>
+                            </xs:element>
+                            <xs:element name="garantia" minOccurs="0"></xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="id" type="xs:ID"></xs:attribute>
+                        <xs:attribute name="mecanics" type="xs:IDREFS"></xs:attribute>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+        
+    </xs:element>
+</xs:schema>

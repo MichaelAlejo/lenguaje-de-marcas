@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<academia xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="p14.xsd">
+    <curs codi="A1" nivell="A1">
+        <nom></nom>
+        <preu descompte="true">10.0</preu>
+        <inici>2008-12-23</inici>
+    </curs>
+    <curs codi="B1" nivell="B1">
+        <nom></nom>
+        <preu>11.0</preu>
+        <inici>2008-01-14</inici>
+    </curs>
+
+    <alumne id="A11" principal="A1" cursos="B1">
+        <nom></nom>
+        <email>mcastillo@gmail.com</email>
+    </alumne>
+</academia>
