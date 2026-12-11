@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:element name="matricules">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="matricula" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="alumne" type="xs:string" />
+                            <xs:element name="data_alta" type="xs:date" />
+                            <xs:element name="moduls">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="modul" type="xs:string" maxOccurs="unbounded" />
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                            <xs:element name="modalitat" type="xs:string" />
+                            <xs:element name="quota" type="xs:decimal" />
+                            <xs:element name="beca" type="xs:boolean" minOccurs="0" />
+                        </xs:sequence>
+                        <xs:attribute name="expedient" type="xs:ID" use="required" />
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>
