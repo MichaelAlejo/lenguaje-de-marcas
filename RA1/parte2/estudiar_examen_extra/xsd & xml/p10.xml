@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<clinica xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="clinica.xsd">
+    <veterinari colegiat="V100">Dr. Jordi Ferrer</veterinari>
+    <veterinari colegiat="V200">Dra. Laia Camps</veterinari>
+
+    <mascota xip="M901" vet="V100">
+        <nom>Thor</nom>
+        <pes unitat="kg">28.4</pes>
+        <vacunat />
+        <observacions>Al·lèrgia al pol·len</observacions>
+    </mascota>
+    <mascota xip="M902" vet="V200">
+        <nom>Nala</nom>
+        <pes unitat="kg">4.2</pes>
+    </mascota>
+</clinica>
