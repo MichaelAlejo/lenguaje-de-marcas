@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE llibreria SYSTEM "llibreria.dtd">
+<llibreria>
+    <editorials>
+        <editorial id_ed="A1" pais="Catalunya">
+            <nom_ed>Editorial Barcanova</nom_ed>
+        </editorial>
+        <editorial id_ed="A2" pais="Altres">
+            <nom_ed>Penguin Random House</nom_ed>
+        </editorial>
+    </editorials>
+    <llibres>
+        <llibre codi_llibre="L01" editorial_ref="A1">
+            <titol>La plaça del Diamant</titol>
+            <isbn>978-84-297-7348-4</isbn>
+            <novetat />
+        </llibre>
+        <llibre codi_llibre="L02" editorial_ref="A2">
+            <titol>1984</titol>
+            <diposit_legal>B-12345-2026</diposit_legal>
+        </llibre>
+    </llibres>
+</llibreria>
