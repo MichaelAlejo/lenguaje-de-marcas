@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE empresa SYSTEM "p9.dtd">
+
+<empresa>
+    <empleat codi="A1"></empleat>
+    <empleat codi="A2" carrec="cuiner"></empleat>
+
+    <projecte ref="B1" equip="A1 A2" estat="actiu">
+        <titol></titol>
+        <pressupost></pressupost>
+        <descripcio></descripcio>
+    </projecte>
+    <projecte ref="B2" equip="A2 A1" estat="tancat">
+        <titol></titol>
+        <pressupost></pressupost>
+    </projecte>
+</empresa>

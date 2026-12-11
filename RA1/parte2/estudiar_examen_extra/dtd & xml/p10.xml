@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE cinema SYSTEM "p10.dtd">
+
+<cinema>
+    <sala id="A1"></sala>
+    <sala id="A2"></sala>
+
+    <pelicules>
+        <pelicula codi="B1" sales="A1" vose="no">
+            <titol></titol>
+            <genere></genere>
+            <estreno />
+        </pelicula>
+        <pelicula codi="B2" sales="A2" vose="si">
+            <titol></titol>
+            <genere></genere>
+            <estreno />
+        </pelicula>
+    </pelicules>
+</cinema>

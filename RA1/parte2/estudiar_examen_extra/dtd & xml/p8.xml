@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE restaurant SYSTEM "p8.dtd">
+
+<restaurant>
+    <client id="A1"></client>
+    <client id="A2"></client>
+
+    <comanda num="B1" client="A2" metode="efectiu">
+        <plat></plat>
+        <taula></taula>
+        <pagat/>
+    </comanda>
+    <comanda num="B2" client="A1" metode="bizum">
+        <plat></plat>
+        <domicili></domicili>
+    </comanda>
+
+</restaurant>

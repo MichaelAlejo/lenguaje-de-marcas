@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE taller SYSTEM "taller_dtd.dtd">
+<!DOCTYPE taller SYSTEM "p5.dtd">
 <taller>
     <mecanic id="M1" torn="mati">Marc Pons</mecanic>
     <mecanic id="M2" torn="tarda">Sara Vila</mecanic>

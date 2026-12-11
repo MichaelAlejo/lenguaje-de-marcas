@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE biblioteca SYSTEM "biblio_dtd.dtd">
+<!DOCTYPE biblioteca SYSTEM "p6.dtd">
 <biblioteca>
     <autor codi="A01">J.R.R. Tolkien</autor>
     <autor codi="A02">Isaac Asimov</autor>

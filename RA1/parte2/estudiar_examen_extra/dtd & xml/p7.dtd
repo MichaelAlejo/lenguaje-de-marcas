@@ -1,0 +1,12 @@
+<!ELEMENT campus (professor, curs+)>
+<!ELEMENT professor (#PCDATA)>
+<!ATTLIST professor dni ID #REQUIRED>
+
+<!ELEMENT curs (nom, aula_virtual?, aula_fisica?, optativa?)>
+<!ATTLIST curs id ID #REQUIRED>
+<!ATTLIST curs docent IDREF #REQUIRED>
+<!ATTLIST curs modalitat CDATA #REQUIRED>
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT aula_virtual (#PCDATA)>
+<!ELEMENT aula_fisica (#PCDATA)>
+<!ELEMENT optativa EMPTY>

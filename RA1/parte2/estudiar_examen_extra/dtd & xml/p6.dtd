@@ -1,0 +1,11 @@
+<!ELEMENT biblioteca (autor+, llibre+)>
+<!ELEMENT autor (#PCDATA)>
+<!ATTLIST autor codi ID #REQUIRED>
+
+<!ELEMENT llibre (titol, pagines, digital?)>
+<!ATTLIST llibre isbn ID #REQUIRED>
+<!ATTLIST llibre autor IDREF #REQUIRED>
+<!ATTLIST llibre format CDATA #IMPLIED>
+<!ELEMENT titol (#PCDATA)>
+<!ELEMENT pagines (#PCDATA)>
+<!ELEMENT digital EMPTY>

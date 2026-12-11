@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE campus SYSTEM "campus_dtd.dtd">
+<!DOCTYPE campus SYSTEM "p7.dtd">
 <campus>
     <professor dni="P10">Elena Costa</professor>
     <curs id="C100" docent="P10" modalitat="online">

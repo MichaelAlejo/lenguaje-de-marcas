@@ -1,0 +1,12 @@
+<!ELEMENT taller (mecanic+, vehicle+)>
+<!ELEMENT mecanic (#PCDATA)>
+<!ATTLIST mecanic id ID #REQUIRED>
+<!ATTLIST mecanic torn CDATA #REQUIRED>
+
+<!ELEMENT vehicle (marca, model, revisat?, observacions?)>
+<!ATTLIST vehicle matricula ID #REQUIRED>
+<!ATTLIST vehicle responsables IDREFS #REQUIRED>
+<!ELEMENT marca (#PCDATA)>
+<!ELEMENT model (#PCDATA)>
+<!ELEMENT revisat EMPTY>
+<!ELEMENT observacions (#PCDATA)>
