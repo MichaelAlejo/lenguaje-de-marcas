@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<cartellera>
+    <pelicula sala="">
+        <titol></titol>
+        <genere></genere>
+        <durada></durada>
+        <versio_original></versio_original>
+    </pelicula>
+    <pelicula sala="">
+        <titol></titol>
+        <genere></genere>
+        <durada></durada>
+        <versio_original></versio_original>
+    </pelicula>
+</cartellera>
