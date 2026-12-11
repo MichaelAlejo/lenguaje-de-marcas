@@ -1,0 +1,14 @@
+<!ELEMENT restaurant (client+, comanda+)>
+<!ELEMENT client (#PCDATA)>
+<!ATTLIST client id ID #REQUIRED>
+
+<!ELEMENT comanda (plat+, (taula | domicili), pagat?)>
+<!ATTLIST comanda
+    num ID #REQUIRED
+    client IDREF #REQUIRED
+    metode (efectiu | targeta | bizum) "targeta"
+>
+<!ELEMENT plat (#PCDATA)>
+<!ELEMENT taula (#PCDATA)>
+<!ELEMENT domicili (#PCDATA)>
+<!ELEMENT pagat EMPTY>
