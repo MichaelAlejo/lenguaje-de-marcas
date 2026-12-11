@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reserves xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="reserves.xsd">
+    <reserva codi="HR105">
+        <client>Anna Puig</client>
+        <data_entrada>2026-12-20</data_entrada>
+        <habitacio tipus="suite" num="302">
+            <preu_nit>145.50</preu_nit>
+            <esmorzar />
+        </habitacio>
+    </reserva>
+    <reserva codi="HR210">
+        <client>Marc Vila</client>
+        <data_entrada>2026-12-22</data_entrada>
+        <habitacio num="104">
+            <preu_nit>75.00</preu_nit>
+        </habitacio>
+    </reserva>
+</reserves>
