@@ -1,0 +1,14 @@
+<!ELEMENT cinema (sala+, pelicules)>
+<!ELEMENT sala (#PCDATA)>
+<!ATTLIST sala id ID #REQUIRED>
+
+<!ELEMENT pelicules (pelicula+)>
+<!ELEMENT pelicula (titol, genere*, estreno?)>
+<!ATTLIST pelicula
+    codi ID #REQUIRED
+    sales IDREFS #REQUIRED
+    vose (si | no) "si"
+>
+<!ELEMENT titol (#PCDATA)>
+<!ELEMENT genere (#PCDATA)>
+<!ELEMENT estreno EMPTY>
