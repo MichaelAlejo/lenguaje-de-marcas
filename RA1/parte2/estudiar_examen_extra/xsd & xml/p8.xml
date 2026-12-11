@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <enviaments xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-            xsi:noNamespaceSchemaLocation="enviaments.xsd">
+            xsi:noNamespaceSchemaLocation="p8.xsd">
     <paquet seguiment="P001" prioritat="urgent">
         <destinatari>Carla Gómez</destinatari>
         <pes unitat="kg">2.5</pes>

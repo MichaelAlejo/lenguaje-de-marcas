@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="reserves">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="reserva" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="client" type="xs:string"></xs:element>
+                            <xs:element name="data_entrada" type="xs:date"></xs:element>
+                            <xs:element name="habitacio">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="preu_nit" type="xs:double"></xs:element>
+                                        <xs:element name="esmorzar" minOccurs="0"></xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="tipus" type="xs:string" use="optional"></xs:attribute>
+                                    <xs:attribute name="num" type="xs:positiveInteger"></xs:attribute>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="codi" type="xs:ID"></xs:attribute>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

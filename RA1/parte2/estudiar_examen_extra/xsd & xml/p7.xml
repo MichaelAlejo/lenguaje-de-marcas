@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <reserves xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-          xsi:noNamespaceSchemaLocation="reserves.xsd">
+          xsi:noNamespaceSchemaLocation="p7.xsd">
     <reserva codi="HR105">
         <client>Anna Puig</client>
         <data_entrada>2026-12-20</data_entrada>
