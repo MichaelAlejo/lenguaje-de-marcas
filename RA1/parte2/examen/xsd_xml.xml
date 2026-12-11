@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aeroport xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="aeroport.xsd">
+    <vol codi_vol="101">
+        <desti>Londres</desti>
+        <classe>TURISTA</classe>
+        <passatgers>180</passatgers>
+        <porta_embarcament>B12</porta_embarcament>
+    </vol>
+    <vol codi_vol="202">
+        <desti>Tòquio</desti>
+        <classe>BUSINESS</classe>
+        <passatgers>45</passatgers>
+    </vol>
+</aeroport>
