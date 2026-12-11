@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE taller SYSTEM "taller_dtd.dtd">
+<taller>
+    <mecanic id="M1" torn="mati">Marc Pons</mecanic>
+    <mecanic id="M2" torn="tarda">Sara Vila</mecanic>
+
+    <vehicle matricula="V1234" responsables="M1 M2">
+        <marca>Seat</marca>
+        <model>Ibiza</model>
+        <revisat />
+    </vehicle>
+    <vehicle matricula="V5678" responsables="M2">
+        <marca>Toyota</marca>
+        <model>Yaris</model>
+        <observacions>Canvi d'oli</observacions>
+    </vehicle>
+</taller>
