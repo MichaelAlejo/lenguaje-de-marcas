@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<concessionari xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="p5.xsd">
+    <cotxe id_cotxe="1">
+        <marca></marca>
+        <combustible>DIESEL</combustible>
+        <potencia>100</potencia>
+        <matricula_anterior></matricula_anterior>
+    </cotxe>
+    <cotxe id_cotxe="2">
+        <marca></marca>
+        <combustible>GASOLINA</combustible>
+        <potencia>200</potencia>
+    </cotxe>
+</concessionari>
